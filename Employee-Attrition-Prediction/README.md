@@ -1,4 +1,4 @@
-# Employee Attrition Prediction — HR Analytics Capstone
+# Employee Attrition Prediction
 
 Predicting why experienced employees leave a company, and building a machine learning model to flag at-risk employees before they resign.
 
@@ -57,13 +57,12 @@ This project answers:
 ├── data/
 │   └── HR_comma_sep.csv          # Dataset
 ├── notebook/
-│   └── HR_Attrition_Capstone.ipynb   # Full analysis notebook (EDA + modeling)
+│   └── Employee_Attrition_Capstone.ipynb   # Full analysis notebook (EDA + modeling)
 ├── images/                       # Saved chart images
 ├── model_results.csv             # Model comparison metrics
 ├── run_analysis.py               # Standalone script version of the analysis
 ├── requirements.txt
 └── README.md
-```
 
 ## How to Run
 
